@@ -16,6 +16,31 @@ GITCLONE="git clone"
 
 SH4GIT=$2
 
+[make-flash] | ROOTIMG 9961472 b available on Partition
+[make-flash] | ROOTIMG 9936644	 b used now
+[make-flash] | ROOTIMG 24828 b FREE
+[make-flash] | ROOTIMG 24 kb FREE
+[make-flash] | ROOTIMG 9,5M	/home/obi/flashimg/BUILD/ufs922_git_2214_titan_p217_mfw-1_lcd-1_gitdest-1_plugins-1_gfw-5_ffm-2-EXT_sh4git-2_nodebug_ROOT.img
+[make-flash] |
+[make-flash] | VARIMG 2621440 b available on Partition
+[make-flash] | VARIMG 2228224	 b used now
+[make-flash] | VARIMG 393216 b FREE
+[make-flash] | VARIMG 384 kb FREE
+
+
+[make-flash] | ROOTIMG 9830400 b available on Partition
+[make-flash] | ROOTIMG 9714991	 b used now
+[make-flash] | ROOTIMG 115409 b FREE
+[make-flash] | ROOTIMG 112 kb FREE
+[make-flash] | ROOTIMG 9,3M	/home/obi/flashimg/BUILD/ufs910_git_2214_titan_p217_mfw-1_lcd-1_gitdest-1_plugins-1_gfw-5_ffm-2-EXT_sh4git-2_nodebug_ROOT.img
+[make-flash] |
+[make-flash] | VARIMG 2621440 b available on Partition
+[make-flash] | VARIMG 2162688	 b used now
+[make-flash] | VARIMG 458752 b FREE
+[make-flash] | VARIMG 448 kb FREE
+
+
+
 case "$1" in
 	clone)
 #		if [ "$(whoami)" == "obiaus" ];then
@@ -43,7 +68,7 @@ case "$1" in
 		ln -s buildsystem-ddt/apps ../apps
 
 		if [ ! -z "$SH4GIT" ] && [ "$SH4GIT" == "2" ];then
-			if [ "$(whoami)" == "obi_aus" ];then
+			if [ "$(whoami)" == "obi" ];then
 			    echo "$FORMAT -------------------------------------------"
 				echo "$FORMAT git clone https://github.com/openaaf/driver"
 				git clone https://github.com/openaaf/driver driver
