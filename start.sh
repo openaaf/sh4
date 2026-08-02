@@ -80,7 +80,7 @@ case "$1" in
 		else
 		    echo "$FORMAT -------------------------------------------"
 			echo "$FORMAT git clone https://github.com/Duckbox-Developers/driver"
-			git clone https://github.com/Duckbox-Developers/driver driver
+			git clone https://github.com/openaaf/driver driver
 		fi
 
 	    echo "$FORMAT -------------------------------------------"
